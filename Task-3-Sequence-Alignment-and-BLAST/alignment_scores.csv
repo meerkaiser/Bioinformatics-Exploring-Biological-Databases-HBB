@@ -1,0 +1,5 @@
+pair,mode,score,identity_pct,covers_first,covers_second
+PAIR1,global,607.0,91.3,"(0, 360)","(0, 360)"
+PAIR1,local,607.0,91.3,"(0, 360)","(0, 360)"
+PAIR2,global,-508.0,98.3,"(300, 420)","(0, 120)"
+PAIR2,local,234.0,98.3,"(300, 420)","(0, 120)"
