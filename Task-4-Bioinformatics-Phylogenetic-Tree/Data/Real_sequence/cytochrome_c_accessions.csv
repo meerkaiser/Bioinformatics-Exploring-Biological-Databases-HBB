@@ -1,0 +1,12 @@
+Scientific name,Common name,UniProt accession,Length (aa),Note
+Homo sapiens,Human,P99999,105,
+Pan troglodytes,Chimpanzee,P99998,105,Same sequence as human
+Mus musculus,Mouse,P62897,105,Somatic form; do not use P00015
+Bos taurus,Cow,P62894,105,
+Equus caballus,Horse,P00004,105,
+Canis lupus familiaris,Dog,P00011,105,
+Gallus gallus,Chicken,P67881,105,
+Xenopus laevis,African clawed frog,Q6GQE4,105,Somatic form A
+Danio rerio,Zebrafish,Q6IQM2,104,
+Drosophila melanogaster,Fruit fly,P84029,108,Cytochrome c-2
+Saccharomyces cerevisiae,Baker's yeast,P00044,109,Isoform 1; suggested outgroup
