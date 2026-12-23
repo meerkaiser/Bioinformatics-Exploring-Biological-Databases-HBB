@@ -1,0 +1,86 @@
+WORKORA TASK KIT
+Bioinformatics - Task 4 of 7: Multiple Alignment and a Phylogenetic Tree
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will align one protein, such as cytochrome c, from 6 to 10 species,
+build a phylogenetic tree with bootstrap values in MEGA, and explain which
+species group together. A made-up practice family with a known true tree
+lets you test your method first; the guide lists checked UniProt entries for
+cytochrome c.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-alignment-and-tree-guide.pdf
+    Multiple alignment, neighbour joining, maximum likelihood and bootstrap
+    values explained; checked cytochrome c entries for 11 species; Clustal
+    Omega and MEGA step by step; checks and problems.
+- 2-tree-report-template.docx
+    A report template: sequences used, alignment screenshot, tree picture,
+    the groups you found, and one limit.
+- practice_family.fasta
+    A made-up protein family from eight made-up species, built along a known
+    tree: align it and build a tree to test your method.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-alignment-and-tree-guide.pdf, especially "Bootstrap values" and
+    "Reading a tree".
+2.  Optional warm-up: align practice_family.fasta and build its tree;
+    compare with the true groups.
+3.  Choose 6 to 10 species from the cytochrome c table (or another protein)
+    and collect their sequences.
+4.  Shorten every header to the species name and align them with Clustal
+    Omega (or MUSCLE in MEGA).
+5.  Build a neighbour-joining or maximum-likelihood tree in MEGA with 500
+    bootstrap replications.
+6.  Root the tree on the most distant species and save it as a picture.
+7.  Fill in 2-tree-report-template.docx: groups, bootstrap values,
+    expectations and one limit.
+
+WHAT TO HAND IN
+---------------
+- A Google Docs or PDF link (view access) with your alignment screenshot,
+  the tree picture with bootstrap values, the species and accessions you
+  used, your explanation and one limit.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] Every sequence is the same protein (check names and lengths).
+[ ] Tree labels are short species names.
+[ ] Bootstrap values are visible on the tree.
+[ ] You compare the groups with what you expected.
+[ ] Your document link opens for anyone with the link.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- UniProt
+    https://www.uniprot.org/
+    Protein entries: accession, length, function and links to structures.
+    Use reviewed entries.
+- Clustal Omega at EMBL-EBI
+    https://www.ebi.ac.uk/jdispatcher/msa/clustalo
+    Multiple sequence alignment in the browser: paste sequences in FASTA
+    format.
+- MEGA (Molecular Evolutionary Genetics Analysis)
+    https://www.megasoftware.net/
+    Free program for alignments and phylogenetic trees (neighbour joining,
+    maximum likelihood).
+
+PLEASE NOTE
+-----------
+- The practice family is made up: its species and sequences do not exist.
+  The cytochrome c entries are real, and were checked on UniProt in December
+  2026.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
